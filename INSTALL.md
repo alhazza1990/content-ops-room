@@ -18,7 +18,7 @@
 Install the "Operations Room" (غرفة العمليات) for me from https://github.com/alhazza1990/content-ops-room . Do every step yourself and tell me in Arabic when it is ready.
 
 1. Clone the repository (git clone https://github.com/alhazza1990/content-ops-room.git ops-room).
-2. Publish ops-room/index.html as a new artifact titled "غرفة العمليات", private to me. Declare these capabilities for it:
+2. Publish ops-room/index.html as a new artifact titled "غرفة العمليات", private to me, with no capabilities. Then call declare_capabilities on it with this whole declaration:
    - db, with rules: collection "staff" read "view", write "admin"; collection "acts" read "view", write "interact".
    - user with scopes profile and email; dictation; downloads; assets; sample with images and webSearch.
    - mcp servers: "Metricool Social Media Management" tools getBrandSettings, createScheduledPost, getScheduledPosts, getLibraryPost, updateScheduledPost; "Google Drive" tools create_file, share_file, download_file_content; "Claude Code Remote" tools list_triggers, create_trigger, update_trigger, list_environments, fire_trigger, delete_trigger.
